@@ -45,7 +45,7 @@
 
 - **作業系統**：Windows 10 / Windows 11（64 位元）
 - **遊戲版本**：FINAL FANTASY XIV 繁體中文版（PC 版）
-- **執行環境**：發布版已自帶所需元件，無需額外安裝環境（依實際需求可調整此行）
+- **執行環境**：發布版已自帶所需元件，無需額外安裝環境
 
 ---
 
@@ -68,3 +68,41 @@
 
 ```powershell
 Get-FileHash .\FF14_LiveMap_Next_<版本號>_Release.zip -Algorithm SHA256
+```
+
+比對輸出的 `Hash` 與對應 `.sha256` 檔案內容完全一致即代表檔案未被竄改或損毀。
+
+---
+
+## 常見問題（FAQ）
+
+<details>
+<summary>Windows Defender SmartScreen 顯示「已保護您的電腦」怎麼辦？</summary>
+
+因獨立發布的桌面程式未購買商業程式碼簽章，Windows 初次執行時可能會跳出未知發行者提示。建議先比對本頁提供的 `.sha256` 雜湊值確認檔案無誤後，再點擊「其他資訊」→「仍要執行」。
+
+</details>
+
+<details>
+<summary>更新版本後需要重新設定或重讀雇員資料嗎？</summary>
+
+不需要。設定檔與本機快取皆與主程式資料夾分離，直接執行新版即可沿用既有資料。
+
+</details>
+
+---
+
+## 問題回報與建議
+
+若遇到功能異常、顯示錯誤或有功能建議，請前往 **[Issues](https://github.com/DarkJF/FF14LiveMap-Releases/issues)** 提交回報，並盡量附上：
+
+- 使用的版本號（例如 `0.7.163`）
+- 問題發生時的操作步驟與畫面截圖
+- 相關地圖名稱或道具名稱
+
+---
+
+## 免責聲明
+
+本工具為非官方社群開發專案，與 SQUARE ENIX CO., LTD. 及任何代理商無任何關聯。  
+FINAL FANTASY XIV 及其相關名稱、商標與遊戲內資料之版權皆歸 © SQUARE ENIX 所有。
