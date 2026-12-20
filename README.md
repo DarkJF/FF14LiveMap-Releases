@@ -45,7 +45,9 @@
 
 - **作業系統**：Windows 10 / Windows 11（64 位元）
 - **遊戲版本**：FINAL FANTASY XIV 繁體中文版（PC 版）
-- **執行環境**：發布版已自帶所需元件，無需額外安裝環境
+- **執行環境**：
+  - [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)（本程式採非獨立發布，電腦需安裝 .NET 10 桌面執行階段）
+  - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)（Windows 11 預設內建，較舊的 Windows 10 若缺少可由此補裝）
 
 ---
 
