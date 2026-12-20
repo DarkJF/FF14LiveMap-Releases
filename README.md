@@ -1,40 +1,70 @@
 # FF14 實時地圖 Next
 
-專為 **FINAL FANTASY XIV 繁體中文版** 打造的桌面即時地圖與輔助查詢工具。
+[![Latest Release](https://img.shields.io/github/v/release/DarkJF/FF14LiveMap-Releases?label=最新版本&color=blue)](https://github.com/DarkJF/FF14LiveMap-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/DarkJF/FF14LiveMap-Releases/total?label=總下載次數&color=brightgreen)](https://github.com/DarkJF/FF14LiveMap-Releases/releases)
+[![Platform](https://img.shields.io/badge/平台-Windows%2010%2F11%20(64--bit)-lightgrey)](#系統需求)
 
-本倉庫僅作為**發布版下載與更新紀錄**使用，不含原始碼。
+專為 **FINAL FANTASY XIV 繁體中文版** 打造的桌面即時地圖與遊戲資訊輔助工具。
+
+> **說明**：本儲存庫僅供**發布版下載、更新紀錄與問題回報**使用，不含專案原始碼。
 
 ---
 
 ## 下載最新版本
 
-👉 **[前往下載最新發布版（Releases）](https://github.com/DarkJF/FF14LiveMap-Releases/releases/latest)**
+👉 **[前往 Releases 下載最新版本](https://github.com/DarkJF/FF14LiveMap-Releases/releases/latest)**
 
-每個版本均提供：
-- `FF14實時地圖_Next_<版本號>_發布版.zip`（主程式壓縮檔）
-- 對應的 `.sha256` 校驗檔
+每個發布版本皆提供以下檔案：
+
+| 檔案名稱 | 說明 |
+| --- | --- |
+| `FF14_LiveMap_Next_<版本號>_Release.zip` | 主程式完整壓縮檔（免安裝） |
+| `FF14_LiveMap_Next_<版本號>_Release.zip.sha256` | SHA-256 檔案完整性校驗值 |
+
+---
+
+## 運作方式與安全性
+
+- **純唯讀設計**：僅以唯讀方式讀取遊戲狀態與本機遊戲資料檔。
+- **零侵入**：不注入遊戲程式、不修改遊戲記憶體、不攔截或代送遊戲封包，也不會模擬鍵盤與滑鼠操作。
+- **無需外掛框架**：獨立執行，不依賴任何第三方啟動器或插件框架。
 
 ---
 
 ## 主要功能
 
-- **即時地圖與完整圖層**：即時顯示角色位置與朝向，支援傳送點、商店、交易員、廣域交易商、住宅區地號、FATE、探索筆記、藏寶圖、採集點、釣魚點與幻卡 NPC 等圖層篩選。
-- **商店與物品搜尋**：點擊地圖商店即可查看商品清單與解鎖條件；內建物品搜尋與配方素材來源查詢（支援直接定位到地圖）。
-- **持有道具與交易板查詢**：整理角色與僱員持有道具，並提供交易板搜尋與提示資訊。
-- **製作與活動輔助**：提供製作步驟建議，以及金碟與季節活動相關輔助面板（如咕波好運道、仙人微彩）。
+- **即時地圖與圖層篩選**：即時追蹤角色位置與朝向，整合傳送點、商店、交易員、廣域交易商、住宅區地號、FATE、探索筆記、藏寶圖、採集點、釣魚點與九宮幻卡 NPC，並支援底圖本機快取。
+- **商店與物品搜尋**：點擊地圖商店即可檢視商品清單與解鎖條件；支援物品搜尋、配方素材樹與取得來源查詢，可一鍵定位至地圖。
+- **持有道具與交易板查詢**：彙整角色背包、兵裝庫、陸行鳥鞍囊、收藏櫃、投影台與已記錄雇員的持有數量，並串接交易板即時查價。
+- **釣魚圖鑑與製作／活動輔助**：提供釣魚圖鑑、天氣與時段推算、製作步驟建議，以及金碟與活動輔助面板（如咕波好運道、仙人微彩）。
 - **3D 外觀預覽**：即時讀取並預覽角色與裝備外觀。
 
 ---
 
-## 使用方式
+## 系統需求
 
-1. 至 **[Releases](https://github.com/DarkJF/FF14LiveMap-Releases/releases/latest)** 下載最新版本的 `.zip` 檔案。
-2. 將壓縮檔**完整解壓縮**到獨立資料夾（請勿直接覆蓋舊版程式目錄，以免殘留舊檔）。
-3. 啟動遊戲後執行主程式即可使用。
+- **作業系統**：Windows 10 / Windows 11（64 位元）
+- **遊戲版本**：FINAL FANTASY XIV 繁體中文版（PC 版）
+- **執行環境**：發布版已自帶所需元件，無需額外安裝環境（依實際需求可調整此行）
+
+---
+
+## 安裝與更新
+
+### 初次安裝
+
+1. 前往 **[Releases](https://github.com/DarkJF/FF14LiveMap-Releases/releases/latest)** 下載最新版本的 `FF14_LiveMap_Next_<版本號>_Release.zip`。
+2. 將壓縮檔**完整解壓縮**至獨立資料夾（建議避開系統槽 `Program Files` 等需要系統管理員權限的目錄）。
+3. 啟動遊戲後，執行資料夾內的主程式即可使用。
+
+### 版本更新
+
+- 請將新版壓縮檔解壓縮至**新的獨立資料夾**，**勿直接覆蓋舊版程式目錄**，以免殘留舊版檔案導致異常。
+- 個人設定、快取與雇員紀錄會保存在獨立的使用者資料目錄中，更換新版資料夾不會遺失既有設定。
 
 ### 檔案完整性驗證（選用）
 
 下載完成後，可在 Windows PowerShell 執行以下指令比對 `.sha256` 雜湊值：
 
 ```powershell
-Get-FileHash .\FF14實時地圖_Next_<版本號>_發布版.zip -Algorithm SHA256
+Get-FileHash .\FF14_LiveMap_Next_<版本號>_Release.zip -Algorithm SHA256
