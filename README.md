@@ -38,6 +38,8 @@
 - **持有道具與交易板查詢**：彙整角色背包、兵裝庫、陸行鳥鞍囊、收藏櫃、投影台與已記錄雇員的持有數量，並串接交易板即時查價。
 - **釣魚圖鑑與製作／活動輔助**：提供釣魚圖鑑、天氣與時段推算、製作步驟建議，以及金碟與活動輔助面板（如咕波好運道、仙人微彩）。
 - **3D 外觀與試穿預覽**：即時讀取並預覽角色與裝備外觀；支援獨立視窗 3D 試穿全部 12 個裝備部位與雙通道染色、武器與發光裝備特效、待機／武器／情感動作播放與時間軸定格、家具／坐騎／寵物／時尚配飾 3D 預覽，以及匯出穿搭分享卡與透明去背 PNG。
+- **管弦樂琴**：以遊戲原版風格瀏覽、搜尋樂譜，查看獲得方法與收集狀態，並可直接在本機試聽（含循環播放與音量調整）。
+- **手機連線**：手機與電腦連同一個 Wi-Fi，掃描 QR 碼即可用瀏覽器查看地圖（3D 外觀與試穿僅限電腦版）。
 
 ---
 
@@ -45,8 +47,9 @@
 
 - **作業系統**：Windows 10 / Windows 11（64 位元）
 - **遊戲版本**：FINAL FANTASY XIV 繁體中文版（PC 版）
-- **執行環境**：
-  - [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)（本程式採非獨立發布，電腦需安裝 .NET 10 桌面執行階段）
+- **執行環境**（以下皆需安裝；缺少 .NET 時，程式啟動會提示並提供下載按鈕）：
+  - [.NET Desktop Runtime 10（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)
+  - [ASP.NET Core Runtime 10（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)
   - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)（Windows 11 預設內建，較舊的 Windows 10 若缺少可由此補裝）
 
 ---
@@ -98,7 +101,7 @@ Get-FileHash .\FF14_LiveMap_Next_<版本號>_Release.zip -Algorithm SHA256
 
 若遇到功能異常、顯示錯誤或有功能建議，請前往 **[Issues](https://github.com/DarkJF/FF14LiveMap-Releases/issues)** 提交回報，並盡量附上：
 
-- 使用的版本號（例如 `0.7.168`）
+- 使用的版本號（例如 `0.7.169`）
 - 問題發生時的操作步驟與畫面截圖
 - 相關地圖名稱或道具名稱
 
